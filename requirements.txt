@@ -1,0 +1,7 @@
+fastapi==0.115.2
+uvicorn[standard]==0.23.2
+sqlalchemy==2.0.23
+pydantic==2.1.1
+python-jose==3.3.0          # JWT token handling
+passlib[bcrypt]==1.8.2      # Password hashing
+python-dotenv==1.0.0        # Optional, for environment variables

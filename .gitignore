@@ -1,0 +1,33 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# SQLite database
+*.db
+*.sqlite3
+
+# Virtual environment
+venv/
+.env/
+.env.* 
+.env.local
+
+# Logs
+*.log
+
+# Pytest cache
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# GitHub Actions 
+.github/workflows/**/artifacts/
